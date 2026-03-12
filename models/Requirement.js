@@ -21,6 +21,19 @@ const requirementSchema = new mongoose.Schema(
       type: String,
       required: true,
     },
+    architectureFlow: {
+      type: String,
+      default: "",
+    },
+    riskScore: {
+      type: Number,
+      default: 0,
+    },
+    riskLevel: {
+      type: String,
+      enum: ["Safe", "Warning", "Critical"],
+      default: "Safe",
+    },
   },
   {
     timestamps: true, // Automatically adds createdAt and updatedAt dates!
